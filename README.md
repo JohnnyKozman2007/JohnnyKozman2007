@@ -24,6 +24,9 @@
   <a href="#-quest-01-the-neurips-2026-verifiers-paper">
     <img src="https://img.shields.io/badge/%F0%9F%93%9C%20NEURIPS%202026-080808?style=for-the-badge&logo=arxiv&logoColor=FF5722&labelColor=16120E" alt="Paper" />
   </a>
+  <a href="https://arxiv.org/abs/2612.47323">
+    <img src="https://img.shields.io/badge/%F0%9F%93%84%20ARXIV%202612.47323-080808?style=for-the-badge&logo=arxiv&logoColor=FF9F1C&labelColor=16120E" alt="arXiv 2612.47323" />
+  </a>
   <a href="https://pytorch.org">
     <img src="https://img.shields.io/badge/%E2%9A%A1%20PYTORCH%20AMBASSADOR-080808?style=for-the-badge&logo=pytorch&logoColor=EE4C2C&labelColor=16120E" alt="PyTorch" />
   </a>
@@ -84,9 +87,34 @@ Code Framework: PyTorch, Distributed Inference, Custom Verifier Benchmarks
 ```
 </details>
 
-<!-- TOGGLE 2: ROLES & EMBASSY -->
+<!-- TOGGLE 2: NEW ARXIV PAPER -->
+<details open>
+<summary><b><kbd>📄 [ QUEST 02 ]: WHOSE WORD IS WORTH CHECKING? (ARXIV)</kbd></b></summary>
+<br>
+
+<div align="center">
+  <a href="https://arxiv.org/abs/2612.47323">
+    <img src="https://img.shields.io/badge/ARXIV-2612.47323-FF5722?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=120D08" alt="arXiv 2612.47323" />
+  </a>
+</div>
+
+<br>
+
+> ### 📄 **"Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies"**
+> * 🏛️ **Venue:** 🌟 **Social Sims Workshop @ AAAI** *(Peer-reviewed, non-archival)*
+> * 🔗 **Preprint:** [arXiv:2612.47323](https://arxiv.org/abs/2612.47323)
+> * 🆔 **Category:** `cs.MA` (Multiagent Systems)
+
+```yaml
+Status: Live on arXiv
+arXiv ID: 2612.47323
+Primary Category: cs.MA
+```
+</details>
+
+<!-- TOGGLE 3: ROLES & EMBASSY -->
 <details>
-<summary><b><kbd>⚡ [ QUEST 02 ]: GUILDS, ROLES & PYTORCH AMBASSADORSHIP</kbd></b></summary>
+<summary><b><kbd>⚡ [ QUEST 03 ]: GUILDS, ROLES & PYTORCH AMBASSADORSHIP</kbd></b></summary>
 <br>
 
 * 🌐 **PyTorch Foundation Ambassador (2026) — MENA**
